@@ -1,0 +1,44 @@
+[
+  {
+    "question": "What is the minimum FD deposit?",
+    "expected_source": "sample_1.pdf",
+    "expected_category": "fixed_deposits_wealth",
+    "answerable": true
+  },
+  {
+    "question": "When will a failed UPI transaction be reversed?",
+    "expected_source": "sample_2.pdf",
+    "expected_category": "payments_upi",
+    "answerable": true
+  },
+  {
+    "question": "What are the annual fees and cashback benefits for Neo credit card?",
+    "expected_source": "sample_3.pdf",
+    "expected_category": "credit_cards",
+    "answerable": true
+  },
+  {
+    "question": "Is the FinBase savings account zero balance?",
+    "expected_source": "sample_4.pdf",
+    "expected_category": "savings_banking",
+    "answerable": true
+  },
+  {
+    "question": "What is the foreclosure charge if I close my personal loan within 18 months?",
+    "expected_source": "sample_5.pdf",
+    "expected_category": "personal_loans",
+    "answerable": true
+  },
+  {
+    "question": "What documents are accepted for KYC?",
+    "expected_source": "sample_6.pdf",
+    "expected_category": "kyc_security",
+    "answerable": true
+  },
+  {
+    "question": "Does FinBase provide a home loan with a 30-year tenure?",
+    "expected_source": null,
+    "expected_category": null,
+    "answerable": false
+  }
+]
